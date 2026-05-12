@@ -1,1 +1,3 @@
-# welcome
+•hi
+•dncuf
+•DON'T DRINK THE LYNEY POTION AT 3AM!!!!!! *NOT CLICKBAIT* *SCARY* *IT WORKED* 😨😨😨😨😨😨
